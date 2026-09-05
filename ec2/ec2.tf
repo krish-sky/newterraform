@@ -3,6 +3,7 @@ resource "aws_instance" "web" {
     instance_type = "t3.micro"
     vpc_security_group_ids = [aws_security_group.allow_tls.id]
 
+
     tags = {
         Name = "robo"
         Project = "Dev"
@@ -31,6 +32,6 @@ resource "aws_security_group" "allow_tls" {
 
 
   tags = {
-    Name = "allow_all_terraform    "
+    Name = "allow_all_terraform"
   }
 }
