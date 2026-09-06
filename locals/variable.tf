@@ -24,7 +24,7 @@ variable "instance_name" {
 
 variable "ec2_tags" {
     default = {
-        Name = "local-demo"
+        Name = "locals-demo"
         Environment = "prod"
     }
 }

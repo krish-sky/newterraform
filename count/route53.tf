@@ -17,3 +17,4 @@ resource "aws_route53_record" "www" {
   ttl     = "1"
   records = [aws_instance.web[index(var.instances, "frontend")].private_ip]
 }
+ 
